@@ -1,0 +1,223 @@
+{
+    "cities": [
+        {
+            "name": "Paris",
+            "real_desc": "The capital of France, known for its art, fashion, gastronomy, and culture. In the 1920s, it was a hub for the 'Lost Generation' of expatriate writers and artists.",
+            "book_role": "The starting point of the novel where the characters live a dissolute life of cafes, drinking, and dancing before their journey to Spain.",
+            "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/6b/Vue_panoramique_de_l%27exposition_universelle_de_1900.jpg/640px-Vue_panoramique_de_l%27exposition_universelle_de_1900.jpg",
+            "chapters": [
+                1,
+                2,
+                3,
+                4,
+                6,
+                7,
+                8,
+                9,
+                10,
+                18,
+                19
+            ],
+            "establishments": [
+                {
+                    "name": "Le Napolitain",
+                    "mapLink": "https://www.google.com/maps/search/?api=1&query=1 Boulevard des Capucines, Paris, France",
+                    "image": "https://miro.medium.com/v2/resize:fit:1100/format:webp/1*x0GgKaLJyazSqeG0ekr60g.jpeg",
+                    "description": "A more upscale caf\u00e9 on the Right Bank where Jake and Robert Cohn have a drink. It represents a shift from the bohemian Left Bank atmosphere to a wealthier setting."
+                },
+                {
+                    "name": "Le Select",
+                    "mapLink": "https://www.google.com/maps/search/?api=1&query=Le Select (Paris)",
+                    "image": "https://miro.medium.com/v2/resize:fit:1100/format:webp/1*QXIGVdcu_R89XP-WwgbVSw.jpeg",
+                    "description": "The Caf\u00e9 Select in Montparnasse is the first bar mentioned in the novel. It is where Jake Barnes meets Robert Cohn and where they frequently gather to drink and watch the passing crowd."
+                },
+                {
+                    "name": "La Rotonde",
+                    "mapLink": "https://www.google.com/maps/search/?api=1&query=La Rotonde Montparnasse",
+                    "image": "https://miro.medium.com/v2/resize:fit:1100/format:webp/1*zqgfRJsxelkkAFiwX2wfPA.jpeg",
+                    "description": "Across the street from the Select, the Rotonde is another popular Montparnasse caf\u00e9. Jake regards it with some disdain, noting that 'no matter what caf\u00e9 in Montparnasse you ask a taxi-driver to bring you to... they always take you to the Rotonde.'"
+                },
+                {
+                    "name": "Le Dome",
+                    "mapLink": "https://www.google.com/maps/search/?api=1&query=Le D\u00f4me Caf\u00e9 Paris",
+                    "image": "https://miro.medium.com/v2/resize:fit:1100/format:webp/1*nI50baYkflZazr_0pxV9Jw.jpeg",
+                    "description": "The D\u00f4me is a major hub for the expatriate community. Jake meets Brett Ashley here, and it serves as a central meeting point for the characters in Paris."
+                },
+                {
+                    "name": "Hotel De Crillon",
+                    "mapLink": "https://www.google.com/maps/search/?api=1&query=H\u00f4tel de Crillon Paris",
+                    "image": "https://miro.medium.com/v2/resize:fit:1100/format:webp/1*L0j7R9uAlAvEpnKJLU7Thg.jpeg",
+                    "description": "The H\u00f4tel de Crillon is where Jake waits for Brett, highlighting the disparity between his deep love for her and her elusive nature. It is a symbol of high-society Paris."
+                },
+                {
+                    "name": "Closerie des Lilas",
+                    "mapLink": "https://www.google.com/maps/search/?api=1&query=La Closerie des Lilas Paris",
+                    "image": "https://miro.medium.com/v2/resize:fit:1100/format:webp/1*JkSzpIGrDjaXX_YKaHjPQg.jpeg",
+                    "description": "Jake's favorite caf\u00e9, described as one of the best cafes in Paris. It is where he comes to write and finds a sense of peace away from the rowdier crowds of the Select or D\u00f4me."
+                },
+                {
+                    "name": "Dingo Bar",
+                    "mapLink": "https://www.google.com/maps/search/?api=1&query=Dingo Bar Paris",
+                    "image": "https://miro.medium.com/v2/resize:fit:1100/format:webp/1*W9kbcOsXRYA4ACd3cgUY4w.jpeg",
+                    "description": "The Dingo Bar is where Jake first meets Mike Campbell. It is described as a place for serious drinkers and is significant for introducing Mike's chaotic energy to the group."
+                },
+                {
+                    "name": "Ritz",
+                    "mapLink": "https://www.google.com/maps/search/?api=1&query=Ritz Paris",
+                    "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/88/Hotel_Ritz_Paris_1900.jpg/1280px-Hotel_Ritz_Paris_1900.jpg",
+                    "description": "The Ritz is the setting for the novel's famous final scene. Jake and Brett have a final meal and taxi ride here, underscoring the tragedy of their relationship amidst luxury."
+                }
+            ]
+        },
+        {
+            "name": "Pamplona",
+            "real_desc": "The capital of Navarre province in northern Spain, famous for the running of the bulls during the San Ferm\u00edn festival.",
+            "book_role": "The central setting for the fiesta (San Ferm\u00edn), where the group's tensions boil over amidst the bullfighting and drinking.",
+            "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/2e/Corrida_en_la_antigua_plaza_de_toros_de_Pamplona_-_Fidel_Astiz_Iriarte.jpg/640px-Corrida_en_la_antigua_plaza_de_toros_de_Pamplona_-_Fidel_Astiz_Iriarte.jpg",
+            "chapters": [
+                8,
+                9,
+                10,
+                11,
+                13,
+                17,
+                19
+            ],
+            "establishments": [
+                {
+                    "name": "Hotel Montoya (Quintana)",
+                    "mapLink": "https://www.google.com/maps/search/?api=1&query=Hotel Montoya Pamplona",
+                    "image": "https://miro.medium.com/v2/resize:fit:750/format:webp/1*u_FF4R8ZbMAukLFgkBMZ2g.jpeg",
+                    "description": "Based on the real Hotel Quintana, the Hotel Montoya is where the group stays in Pamplona. Montoya, the owner, is an aficionado who initially respects Jake but grows disappointed as Jake associates with the 'corrupt' expatriates."
+                },
+                {
+                    "name": "Cafe Iru\u00f1a",
+                    "mapLink": "https://www.google.com/maps/search/?api=1&query=Caf\u00e9 Iru\u00f1a Pamplona",
+                    "image": "https://miro.medium.com/v2/resize:fit:1100/format:webp/1*8-NVDuPAj8N2K3deXb1XbA.jpeg",
+                    "description": "The Caf\u00e9 Iru\u00f1a in Pamplona is the group's headquarters during the fiesta. It is where they spend hours drinking and watching the crowds in the square, and where many key confrontations occur."
+                }
+            ]
+        },
+        {
+            "name": "Bayonne",
+            "real_desc": "A city in the French Basque Country, known for its chocolate, ham, and proximity to the Spanish border.",
+            "book_role": "A quiet stopover where Jake and Bill relax and fish before the chaos of Pamplona.",
+            "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/7/7e/Bayonne-La_ville_vue_de_Saint_Esprit-1900.jpg/640px-Bayonne-La_ville_vue_de_Saint_Esprit-1900.jpg",
+            "chapters": [
+                9,
+                10,
+                15,
+                19
+            ],
+            "establishments": []
+        },
+        {
+            "name": "Burguete",
+            "real_desc": "A small village in the Pyrenees mountains of Navarre, Spain, popular for trout fishing.",
+            "book_role": "An idyllic, peaceful retreat where Jake and Bill go fishing to escape the city life.",
+            "image": "https://flyfishing-and-flytying.co.uk/wp-content/uploads/2023/07/spanish-pyrenees-2.jpg",
+            "chapters": [
+                9,
+                10,
+                11,
+                12,
+                13
+            ],
+            "establishments": []
+        },
+        {
+            "name": "San Sebastian",
+            "real_desc": "A resort town on the Bay of Biscay in Spain's mountainous Basque Country, known for its beaches and world-class restaurants.",
+            "book_role": "A place of relaxation for Jake after the fiesta, where he swims and tries to recover.",
+            "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/37/The_harbor%2C_San_Sebasti%C3%A1n%2C_Spain-LCCN2001699363.jpg/640px-The_harbor%2C_San_Sebasti%C3%A1n%2C_Spain-LCCN2001699363.jpg",
+            "chapters": [
+                7,
+                8,
+                9,
+                10,
+                13,
+                16,
+                17,
+                18,
+                19
+            ],
+            "establishments": []
+        },
+        {
+            "name": "Madrid",
+            "real_desc": "The capital of Spain, a city of elegant boulevards and expansive, manicured parks.",
+            "book_role": "The final destination where the story concludes, representing the end of the journey and the relationship between Jake and Brett.",
+            "image": "https://storage.googleapis.com/hippostcard/p/f199d83c82683b30b09a07a24fbc1e67-800.jpg",
+            "chapters": [
+                14,
+                16,
+                19
+            ],
+            "establishments": [
+                {
+                    "name": "Hotel Montana (Hostal Aguilar)",
+                    "mapLink": "https://www.google.com/maps/search/?api=1&query=Hostal Aguilar, Madrid",
+                    "image": "https://miro.medium.com/v2/resize:fit:1100/format:webp/1*giqtoGMNX0r4KKvK8efAGw.jpeg",
+                    "description": "The Hotel Montana (Hostal Aguilar) in Madrid is where Brett stays after leaving Romero. It is the setting for the novel's denouement, where Jake comes to rescue Brett one last time."
+                }
+            ]
+        },
+        {
+            "name": "Biarritz",
+            "real_desc": "An elegant seaside town on southwestern France's Basque coast, a popular resort for European royalty.",
+            "book_role": "Mentioned as a fashionable resort location.",
+            "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/21/Villa_Belsa%2C_Biarritz%2C_Pyrenees%2C_France-LCCN2001698618.jpg/640px-Villa_Belsa%2C_Biarritz%2C_Pyrenees%2C_France-LCCN2001698618.jpg",
+            "chapters": [
+                4,
+                9,
+                16,
+                17,
+                18,
+                19
+            ],
+            "establishments": []
+        },
+        {
+            "name": "Hendaye",
+            "real_desc": "A beach town in the French Basque Country, right on the border with Spain.",
+            "book_role": "A border town passed through on the way to Spain.",
+            "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/7/75/Fontarrabie_depuis_Hendaye_2012.jpg/640px-Fontarrabie_depuis_Hendaye_2012.jpg",
+            "chapters": [
+                9,
+                19
+            ],
+            "establishments": []
+        },
+        {
+            "name": "Roncesvalles",
+            "real_desc": "A small village in Navarre, Spain, famous for the Battle of Roncevaux Pass and its monastery.",
+            "book_role": "Where Jake and Bill get off the bus to go fishing.",
+            "image": "https://roncesvalles.es/wp-content/uploads/2022/01/CAMINO.jpg",
+            "chapters": [
+                11,
+                13
+            ],
+            "establishments": []
+        },
+        {
+            "name": "Tours",
+            "real_desc": "A university town between France's Cher and Loire rivers, a gateway to the Loire Valley chateaux.",
+            "book_role": "Briefly mentioned during travels.",
+            "image": "https://images.winalist.com/blog/wp-content/uploads/2021/10/22173828/AdobeStock_244342478-1500x730.jpeg",
+            "chapters": [
+                9
+            ],
+            "establishments": []
+        },
+        {
+            "name": "Bordeaux",
+            "real_desc": "A hub of the famed wine-growing region, known for its Gothic Cath\u00e9drale Saint-Andr\u00e9.",
+            "book_role": "A transit point in their travels through France.",
+            "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/d/d6/Place_de_la_Bourse%2C_Bordeaux%2C_France.jpg/800px-Place_de_la_Bourse%2C_Bordeaux%2C_France.jpg",
+            "chapters": [
+                9
+            ],
+            "establishments": []
+        }
+    ]
+}

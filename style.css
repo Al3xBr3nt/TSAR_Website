@@ -1,0 +1,231 @@
+body {
+    font-family: 'Georgia', serif;
+    background-color: #f4f1ea;
+    color: #333;
+    margin: 0;
+    padding: 0;
+}
+
+header {
+    background-color: #8b4513;
+    color: #fff;
+    padding: 30px;
+    text-align: center;
+    box-shadow: 0 4px 6px rgba(0,0,0,0.1);
+}
+
+h1 {
+    margin: 0;
+    font-size: 3em;
+    letter-spacing: 1px;
+}
+
+header p {
+    font-size: 1.2em;
+    margin-top: 10px;
+    font-style: italic;
+    color: #e0d0b0;
+}
+
+.container {
+    max-width: 1000px;
+    margin: 40px auto;
+    padding: 0 20px;
+}
+
+.city-block {
+    background-color: #fff;
+    border: 1px solid #dcdcdc;
+    border-radius: 8px;
+    margin-bottom: 30px;
+    box-shadow: 0 2px 5px rgba(0,0,0,0.05);
+    overflow: hidden;
+    transition: transform 0.2s, box-shadow 0.2s;
+    cursor: pointer;
+}
+
+.city-block:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+}
+
+.city-header {
+    display: flex;
+    flex-direction: row;
+    height: 300px;
+}
+
+.city-info {
+    flex: 1;
+    padding: 30px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    border-right: 1px solid #eee;
+}
+
+.city-image {
+    width: 400px;
+    height: 100%;
+}
+
+.city-image img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+.city-name {
+    font-size: 2.5em;
+    color: #8b4513;
+    margin-bottom: 15px;
+    font-weight: bold;
+}
+
+.city-desc, .book-role {
+    margin-bottom: 10px;
+    line-height: 1.6;
+}
+
+.role-label {
+    font-weight: bold;
+    color: #d2691e;
+    text-transform: uppercase;
+    font-size: 0.8em;
+    letter-spacing: 1px;
+}
+
+.chapters-list {
+    margin-top: 15px;
+    font-style: italic;
+    color: #666;
+    font-size: 0.9em;
+}
+
+/* Expanded Establishment Section */
+.establishments-container {
+    background-color: #faf8f5;
+    border-top: 1px solid #eee;
+    padding: 0 30px;
+    max-height: 0;
+    overflow: hidden;
+    transition: max-height 0.5s ease-out, padding 0.5s ease;
+}
+
+.establishments-container.open {
+    padding: 30px;
+    max-height: 2000px;
+    border-top: 1px solid #dcdcdc;
+}
+
+/* New Grid Container - Horizontal Scroll */
+.establishments-grid {
+    display: flex;
+    overflow-x: auto;
+    gap: 20px;
+    padding-bottom: 20px; /* Space for scrollbar */
+    width: 100%;
+    
+    /* Scroll Snapping */
+    scroll-snap-type: x mandatory;
+    scroll-behavior: smooth;
+    
+    /* Hide scrollbar for cleaner look (optional, but good for UX to keep visible on desktop) */
+    /* -ms-overflow-style: none;  IE and Edge */
+    /* scrollbar-width: none;  Firefox */
+}
+
+/* Card Style (Expedia-like) */
+.establishment-card {
+    background: #fff;
+    border-radius: 8px;
+    overflow: hidden;
+    box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+    transition: transform 0.2s, box-shadow 0.2s;
+    display: flex;
+    flex-direction: column;
+    border: 1px solid #e0e0e0;
+    
+    /* Fixed width for horizontal scrolling */
+    flex: 0 0 300px;
+    scroll-snap-align: start;
+}
+
+.establishment-card:hover {
+    transform: translateY(-4px);
+    box-shadow: 0 8px 16px rgba(0,0,0,0.15);
+}
+
+.establishment-card img {
+    width: 100%;
+    height: 160px;
+    object-fit: cover;
+}
+
+.establishment-content {
+    padding: 15px;
+    flex-grow: 1;
+    display: flex;
+    flex-direction: column;
+}
+
+.establishment-name {
+    font-size: 1.2em;
+    font-weight: bold;
+    color: #333;
+    margin: 0 0 5px 0;
+}
+
+.establishment-role {
+    font-size: 0.85em;
+    color: #555;
+    margin-bottom: 12px;
+    font-style: italic;
+    background-color: #f9f9f9;
+    padding: 8px;
+    border-radius: 4px;
+    border-left: 3px solid #d2691e;
+    line-height: 1.4;
+}
+
+.establishment-map-link {
+    margin-top: auto;
+    padding-top: 10px;
+    border-top: 1px solid #eee;
+}
+
+.establishment-map-link a {
+    color: #d2691e;
+    text-decoration: none;
+    font-weight: bold;
+    font-size: 0.9em;
+    display: inline-flex;
+    align-items: center;
+}
+
+.establishment-map-link a:hover {
+    text-decoration: underline;
+}
+
+.no-establishments {
+    font-style: italic;
+    color: #999;
+    text-align: center;
+    padding: 20px;
+    width: 100%;
+}
+
+@media (max-width: 768px) {
+    .city-header {
+        flex-direction: column;
+        height: auto;
+    }
+    .city-image {
+        width: 100%;
+        height: 200px;
+    }
+    .city-info {
+        border-right: none;
+        border-bottom: 1px solid #eee;
+    }
+}
